@@ -89,7 +89,8 @@
 - [ZeroByte у homelab: як підняти self-hosted бекапи на Docker з SMB, локальним репозиторієм і Google Drive через rclone](https://homelab.net.ua/statti/bekapy-na-docker/) — Покроковий технічний how-to для розгортання ZeroByte у homelab: підключення SMB, створення локального репозиторію і вива…
 
 ## Програмування
+- [PowerShell-скрипт для інвентаризації Windows ПК у LAN](https://homelab.net.ua/statti/powershell-inventory-windows-pc-lan-csv/) — PowerShell-скрипт для інвентаризації Windows ПК збирає по LAN базові дані з хостів через WinRM і складає їх у CSV: ім’я,…
 - [Python-скрипт перевірки TLS-сертифікатів з Telegram або email](https://homelab.net.ua/statti/python-perevirka-tls-sertyfikativ-telegram-email/) — Перевірка TLS-сертифікатів Python - це вузький скрипт для контролю строку дії сертифікатів на списку хостів. Раз на день…
 
 ---
-Автоматично оновлено: 2026-09-24 09:02 UTC
+Автоматично оновлено: 2026-10-18 07:01 UTC
